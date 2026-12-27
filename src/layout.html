@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+{{robots}}
+<link rel="canonical" href="{{canonical}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LOUNGE">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta name="theme-color" content="#170b33">
+<link rel="icon" href="{{base}}assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="{{base}}assets/apple-touch-icon.png">
+<meta property="og:image" content="https://www.lounge.run.place/assets/social.png">
+<link rel="stylesheet" href="{{base}}assets/styles.css">
+<script src="{{base}}assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="wrap bar">
+    <a class="brand" href="{{base}}index.html"><img src="{{base}}assets/logo.png" width="44" height="44" alt=""><span>LOUNGE</span></a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu" hidden>Menu</button>
+    <nav id="menu" class="menu" aria-label="Main">
+      <ul>
+        <li><a data-nav href="{{base}}index.html">Home</a></li>
+        <li><a data-nav href="{{base}}features.html">Features</a></li>
+        <li><a data-nav href="{{base}}privacy.html">Privacy &amp; Safety</a></li>
+        <li><a data-nav href="{{base}}roadmap.html">Roadmap</a></li>
+        <li><a data-nav href="{{base}}about.html">About</a></li>
+        <li><a data-nav href="{{base}}news.html">News / Community</a></li>
+        <li><a href="{{support_nav}}">Support</a></li>
+      </ul>
+      <div class="menu-actions">
+        <a class="signin" href="{{sign_in}}">Sign In</a>
+        <a class="button button-small" href="{{sign_up}}">Get Started</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+{{content}}
+</main>
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="brand"><img src="{{base}}assets/logo.png" width="44" height="44" alt=""><span>LOUNGE</span></p>
+      <p>Your space. Your people. Your conversations.</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="{{base}}about.html">About</a></li>
+        <li><a href="{{base}}features.html">Features</a></li>
+        <li><a href="{{base}}privacy.html">Privacy &amp; Safety</a></li>
+        <li><a href="{{base}}roadmap.html">Roadmap</a></li>
+        <li><a href="{{base}}news.html">News / Community</a></li>
+        <li>{{support_footer}}</li>
+        <li><a href="{{base}}contact.html">Contact</a></li>
+        <li><a href="{{base}}terms.html">Terms of Service</a></li>
+        <li><a href="{{base}}privacy-policy.html">Privacy Policy</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap"><p class="legal">&copy; {{year}} LOUNGE. All rights reserved.</p></div>
+</footer>
+</body>
+</html>
