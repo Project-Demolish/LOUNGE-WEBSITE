@@ -29,7 +29,6 @@
     <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu" hidden>Menu</button>
     <nav id="menu" class="menu" aria-label="Main">
       <ul>
-        <li><a data-nav href="index.html" aria-current="page">Home</a></li>
         <li><a data-nav href="features.html">Features</a></li>
         <li><a data-nav href="privacy.html">Privacy &amp; Safety</a></li>
         <li><a data-nav href="roadmap.html">Roadmap</a></li>
@@ -39,99 +38,92 @@
       </ul>
       <div class="menu-actions">
         <a class="signin" href="get-started.html">Sign In</a>
-        <a class="button button-small" href="get-started.html">Get Started</a>
+        <a class="button button-small button-light" href="https://docs.google.com/forms/d/e/1FAIpQLSfpPFkHou2tb_deLwdVKEw17C29ndEgbx3QEqC7tSznqMcQiw/viewform">Get Early Access</a>
       </div>
     </nav>
   </div>
 </header>
 <main id="main" tabindex="-1">
-<section class="hero dark">
+<section class="hero split-hero dark">
   <div class="wrap hero-grid">
     <div>
       <h1><span>Your space.</span> <span>Your people.</span> <span>Your conversations.</span></h1>
       <p class="lead">Meet people, build communities and enjoy conversations in a space designed around you.</p>
-      <p class="actions">
-        <a class="button" href="get-started.html">Get Started</a>
-        <a class="button button-ghost" href="#features">Explore Features</a>
-      </p>
-      <p class="fine">LOUNGE hasn't launched yet. Registration isn't open.</p>
+      <p class="actions"><a class="pill" href="https://docs.google.com/forms/d/e/1FAIpQLSfpPFkHou2tb_deLwdVKEw17C29ndEgbx3QEqC7tSznqMcQiw/viewform">Get Early Access <span aria-hidden="true">&rarr;</span></a><a class="pill-blue" href="#features">Explore Features</a></p>
+      <p class="fine">LOUNGE hasn't launched yet. Early access sign-ups use a Google Form.</p>
     </div>
     <figure class="preview">
-      <div class="room" role="img" aria-label="Concept illustration of LOUNGE: a room called Friday Film Club with a short conversation, the people in the room and an upcoming event.">
-        <div class="room-tabs"><span class="on">Friday Film Club</span><span>Trail Walkers</span><span>Study Nook</span></div>
-        <div class="seats"><span class="a1">A</span><span class="a2">M</span><span class="a3">T</span><span class="a4">R</span><em>4 in the room</em></div>
-        <div class="talk">
-          <p class="bubble"><b>Aroha</b>Movie night this week?</p>
-          <p class="bubble"><b>Mika</b>Yes! I'll bring the list.</p>
-          <p class="bubble mine"><b>You</b>Count me in.</p>
-        </div>
-        <div class="event"><b>Movie night</b><span>Friday, 7:30 pm</span><i>I'm going</i></div>
-        <div class="composer">Say something…</div>
-      </div>
-      <figcaption>Concept preview with made-up names. The final app may look different.</figcaption>
+      <a class="shot" href="assets/app-screenshot.webp"><img src="assets/app-screenshot.webp" srcset="assets/app-screenshot-small.webp 960w, assets/app-screenshot.webp 1920w" sizes="(max-width: 980px) 95vw, 720px" width="1920" height="1200" alt="The LOUNGE app showing a direct message chat with Leo about game night, a list of conversations and Leo's profile."></a>
+      <figcaption>The LOUNGE app before launch, shown with test accounts. Select the picture to enlarge it.</figcaption>
     </figure>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap panel-big blue show">
+    <div><h2>Make it yours <em>without the fuss</em></h2><p>Profiles, avatars, banners, light and dark themes and chat appearance. Personal, without endless settings. Customisation options are planned.</p></div>
+    <div class="stack" role="img" aria-label="Concept illustration: three profile cards in different colours"><div class="profile c1"><div class="banner"></div><span class="face">M</span><b>Mika</b><span>Keeper of the film list.</span></div><div class="profile c2"><div class="banner"></div><span class="face">A</span><b>Aroha</b><span>Film fan and weekend walker.</span></div><div class="profile c3"><div class="banner"></div><span class="face">T</span><b>Tama</b><span>Here for the comedies.</span></div></div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap panel-big violet show">
+    <div><h2>Do more <em>than talk</em></h2><p>Plan events, see what's coming up and take part in activities together. Planned.</p></div>
+    <div><div class="window" role="img" aria-label="Concept illustration: a list of upcoming events in a community">
+        <div class="room-tabs"><span class="on">Friday Film Club</span><span>Trail Walkers</span><span>Study Nook</span></div>
+        <div class="topics"><span class="on">coming up</span><span>activities</span></div>
+        <div class="row"><b>FRI</b><span>Movie night</span><i>7:30 pm</i></div>
+        <div class="row"><b>SAT</b><span>Hill walk</span><i>9:00 am</i></div>
+        <div class="row"><b>SUN</b><span>Study session</span><i>2:00 pm</i></div>
+        <div class="row"><b>TUE</b><span>Pick the next film</span><i>Vote</i></div>
+      </div></div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap panel-big plum show">
+    <div><h2>Communities <em>with room for every topic</em></h2><p>Give each subject its own channel, so the plans don't get buried under the memes. Planned.</p></div>
+    <div class="art" role="img" aria-label="Concept illustration: a community and its channels"><div class="tile wide"><b>Trail Walkers</b><span>Weekend walks and good views</span></div><div class="tile"><b>routes</b><span>Where to next?</span></div><div class="tile"><b>photos</b><span>Share the view</span></div><div class="tile"><b>gear</b><span>Tips and swaps</span></div><div class="tile"><b>meet-ups</b><span>Saturday plans</span></div></div>
+  </div>
+</section>
+
+<section class="section dots-bg">
+  <div class="wrap columns">
+    <div>
+      <h2>Your privacy <em>matters.</em></h2>
+      <p>These are the commitments guiding how we design LOUNGE.</p>
+      <p class="actions"><a class="pill" href="privacy.html">Privacy &amp; Safety <span aria-hidden="true">&rarr;</span></a></p>
+      <p><span class="button button-ghost">Support and Safety resources <span class="soon">(coming soon)</span></span></p>
+    </div>
+    <ul class="lines">
+      <li><h3>Your information</h3><p>Protecting user information, secure accounts and responsible data handling.</p></li>
+      <li><h3>Your choices</h3><p>Privacy controls, and you decide who can message you.</p></li>
+      <li><h3>Your safety</h3><p>Reporting, blocking, community moderation and ongoing safety improvements.</p></li>
+    </ul>
   </div>
 </section>
 
 <section class="section" id="features">
   <div class="wrap">
-    <h2>What we're building</h2>
-    <p class="intro">Every feature below is planned. None is available yet.</p>
-    <ul class="cards"><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span><h3>Direct Messages</h3><p>Private conversations, one to one or with a few people you choose.</p><span class="badge badge-planned">Planned</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 11a3 3 0 100-6 3 3 0 000 6zM3 20c0-4 3-6 6-6s6 2 6 6M16 11a3 3 0 000-6M17 14c3 .5 4 3 4 6"/></svg></span><h3>Friends</h3><p>Keep the people you like close, and decide who can send you a request.</p><span class="badge badge-planned">Planned</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg></span><h3>Communities</h3><p>A home for a club, a class, a game night or any shared interest.</p><span class="badge badge-planned">Planned</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h11M4 17h14"/></svg></span><h3>Channels</h3><p>Give each topic its own place so conversations stay easy to follow.</p><span class="badge badge-planned">Planned</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21a9 9 0 100-18 9 9 0 000 18zM15.5 8.5l-2 5-5 2 2-5z"/></svg></span><h3>Discover</h3><p>Find communities that match what you enjoy, when you feel like exploring.</p><span class="badge badge-planned">Planned</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zM4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span><h3>Profiles</h3><p>Show who you are, and choose how much you share.</p><span class="badge badge-planned">Planned</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></svg></span><h3>Events</h3><p>Plan get-togethers and see what is coming up in your communities.</p><span class="badge badge-planned">Planned</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.2 1.2 6-5.3-3-5.3 3 1.2-6L3.400 9.300l6-.7z"/></svg></span><h3>Activities</h3><p>Things to do together, for when you want more than talking.</p><span class="badge badge-planned">Planned</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18c2 0 2-1.500 1.500-2.500s0-2.500 1.500-2.500h3c2 0 3-1.500 3-4 0-5-4-9-9-9zM7.500 11h.01M11 7.500h.01M15.500 8.500h.01"/></svg></span><h3>Customisation</h3><p>Themes and profile touches that make the space feel like yours.</p><span class="badge badge-planned">Planned</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 16V10a6 6 0 0112 0v6l2 2H4zM10 21h4"/></svg></span><h3>Notifications</h3><p>Hear about what matters to you and quieten what doesn&#x27;t.</p><span class="badge badge-planned">Planned</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8M16 5v4M10 15v4"/></svg></span><h3>Community Management</h3><p>Roles and moderation tools to help organisers look after their members.</p><span class="badge badge-planned">Planned</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg></span><h3>Safety and Privacy</h3><p>Blocking, reporting and clear controls over who can reach you.</p><span class="badge badge-planned">Planned</span></li></ul>
+    <h2 class="center">Everything we're building</h2>
+    <p class="intro center">Some features are in development and the rest are planned. None is publicly available yet.</p>
+    <ul class="cards"><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span><h3>Direct Messages</h3><p>Private conversations, one to one or with a few people you choose.</p><span class="badge badge-development">In Development</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 11a3 3 0 100-6 3 3 0 000 6zM3 20c0-4 3-6 6-6s6 2 6 6M16 11a3 3 0 000-6M17 14c3 .5 4 3 4 6"/></svg></span><h3>Friends</h3><p>Keep the people you like close, and decide who can send you a request.</p><span class="badge badge-development">In Development</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg></span><h3>Communities</h3><p>A home for a club, a class, a game night or any shared interest.</p><span class="badge badge-planned">Planned</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h11M4 17h14"/></svg></span><h3>Channels</h3><p>Give each topic its own place so conversations stay easy to follow.</p><span class="badge badge-planned">Planned</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21a9 9 0 100-18 9 9 0 000 18zM15.5 8.5l-2 5-5 2 2-5z"/></svg></span><h3>Discover</h3><p>Find communities that match what you enjoy, when you feel like exploring.</p><span class="badge badge-planned">Planned</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zM4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span><h3>Profiles</h3><p>Show who you are, and choose how much you share.</p><span class="badge badge-development">In Development</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></svg></span><h3>Events</h3><p>Plan get-togethers and see what is coming up in your communities.</p><span class="badge badge-planned">Planned</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.2 1.2 6-5.3-3-5.3 3 1.2-6L3.400 9.300l6-.7z"/></svg></span><h3>Activities</h3><p>Things to do together, for when you want more than talking.</p><span class="badge badge-planned">Planned</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18c2 0 2-1.500 1.500-2.500s0-2.500 1.500-2.500h3c2 0 3-1.500 3-4 0-5-4-9-9-9zM7.500 11h.01M11 7.500h.01M15.500 8.500h.01"/></svg></span><h3>Customisation</h3><p>Themes and profile touches that make the space feel like yours.</p><span class="badge badge-planned">Planned</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 16V10a6 6 0 0112 0v6l2 2H4zM10 21h4"/></svg></span><h3>Notifications</h3><p>Hear about what matters to you and quieten what doesn&#x27;t.</p><span class="badge badge-planned">Planned</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8M16 5v4M10 15v4"/></svg></span><h3>Community Management</h3><p>Roles and moderation tools to help organisers look after their members.</p><span class="badge badge-planned">Planned</span></li><li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg></span><h3>Safety and Privacy</h3><p>Blocking, reporting and clear controls over who can reach you.</p><span class="badge badge-planned">Planned</span></li></ul>
     <p class="center"><a class="button button-outline" href="features.html">More about the features</a></p>
   </div>
 </section>
 
-<section class="section dark">
-  <div class="wrap split">
-    <div>
-      <h2>Your privacy matters.</h2>
-      <p class="lead">These are the commitments guiding how we design LOUNGE.</p>
-      <p class="actions">
-        <a class="button" href="privacy.html">Privacy &amp; Safety</a>
-        <span class="button button-ghost">Support and Safety resources <span class="soon">(coming soon)</span></span>
-      </p>
-    </div>
-    <ul class="ticks">
-      <li>Protecting your information</li><li>Secure accounts</li>
-      <li>Clear privacy controls</li><li>You choose who can message you</li>
-      <li>Reporting and blocking</li><li>Community moderation</li>
-      <li>Responsible data handling</li><li>Ongoing safety improvements</li>
-    </ul>
-  </div>
-</section>
-
-<section class="section tint">
-  <div class="wrap split">
-    <div>
-      <h2>Make it feel like yours</h2>
-      <p>Personalise the parts that matter, without digging through endless settings. These options are planned.</p>
-    </div>
-    <ul class="chips">
-      <li>Light and dark themes</li><li>Profile customisation</li><li>Avatars and banners</li>
-      <li>Chat appearance</li><li>Selected colour themes</li><li>Notification preferences</li>
-    </ul>
+<section class="section">
+  <div class="wrap show">
+    <div><h2>The LOUNGE Shop <span class="badge badge-development">In Development</span></h2><p>Cosmetic items such as avatars, frames, backgrounds, nameplates, profile and community decorations, and bundles. You may be able to earn Cookies to use here. How Cookies work hasn't been finalised, and the Shop isn't open yet.</p></div>
+    <div class="art" role="img" aria-label="Concept illustration: examples of cosmetic item types"><div class="tile item"><i class="ring"></i><span>Frames</span></div><div class="tile item"><i class="sky"></i><span>Backgrounds</span></div><div class="tile item"><i class="plate"></i><span>Nameplates</span></div><div class="tile item"><i class="dots"></i><span>Decorations</span></div></div>
   </div>
 </section>
 
 <section class="section">
-  <div class="wrap split">
-    <div>
-      <h2>The LOUNGE Shop <span class="badge badge-planned">Planned</span></h2>
-      <p>We're planning a Shop for cosmetic items. You may be able to earn Cookies and use them there. How Cookies work hasn't been finalised, and the Shop isn't open.</p>
-    </div>
-    <ul class="chips">
-      <li>Avatars</li><li>Frames</li><li>Backgrounds</li><li>Nameplates</li>
-      <li>Profile decorations</li><li>Community decorations</li><li>Bundles</li>
-    </ul>
-  </div>
-</section>
-
-<section class="section tint">
   <div class="wrap">
     <h2>Roadmap</h2>
     <p class="intro">Follow what's planned, what's being worked on and what has shipped.</p>
-    <div class="roadmap"><section class="column column-planned"><h3>Planned</h3><ul><li>Direct Messages</li><li>Friends</li><li>Communities</li><li>Channels</li></ul><p class="more">and 8 more</p></section><section class="column column-development"><h3>In Development</h3><p class="empty">Nothing has been announced as in development yet.</p></section><section class="column column-released"><h3>Released</h3><p class="empty">Nothing has been released yet.</p></section></div>
+    <div class="roadmap"><section class="column column-planned"><h3>Planned</h3><ul><li>Communities</li><li>Channels</li><li>Discover</li><li>Events</li></ul><p class="more">and 5 more</p></section><section class="column column-development"><h3>In Development</h3><ul><li>Direct Messages</li><li>Friends</li><li>Profiles</li></ul></section><section class="column column-released"><h3>Released</h3><p class="empty">Nothing has been released yet.</p></section></div>
     <p class="center"><a class="button button-outline" href="roadmap.html">View the roadmap</a></p>
   </div>
 </section>
@@ -147,19 +139,19 @@
   </div>
 </section>
 
-<section class="section tint">
+<section class="section">
   <div class="wrap narrow center">
     <h2>A community to belong to</h2>
     <p>In time, you'll be able to meet other people on LOUNGE, join communities and take part in activities together. We'll link the official community here once it opens.</p>
   </div>
 </section>
 
-<section class="section dark cta">
-  <div class="wrap narrow center">
+<section class="closing">
+  <div class="wrap closing-panel dark center">
     <h2>Ready to find your space?</h2>
     <p class="lead">Join LOUNGE and discover a new way to connect.</p>
-    <p><a class="button" href="get-started.html">Get Started</a></p>
-    <p class="fine">Registration will open when LOUNGE launches.</p>
+    <p><a class="pill" href="https://docs.google.com/forms/d/e/1FAIpQLSfpPFkHou2tb_deLwdVKEw17C29ndEgbx3QEqC7tSznqMcQiw/viewform">Get Early Access <span aria-hidden="true">&rarr;</span></a></p>
+    <p class="fine">Early access sign-ups use a Google Form.</p>
   </div>
 </section>
 
@@ -167,24 +159,18 @@
 <footer class="footer">
   <div class="wrap footer-grid">
     <div>
-      <p class="brand"><img src="assets/logo.png" width="44" height="44" alt=""><span>LOUNGE</span></p>
-      <p>Your space. Your people. Your conversations.</p>
+      <a class="brand" href="index.html"><img src="assets/logo.png" width="44" height="44" alt=""><span>LOUNGE</span></a>
+      <p>Your space. Your people.<br>Your conversations.</p>
+      <ul class="social" aria-label="LOUNGE on social media"><li><a href="https://www.facebook.com/profile.php?id=61598184419482" rel="noopener">Facebook</a></li><li><a href="https://www.instagram.com/lounge.real/" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/@LOUNGE-u8n" rel="noopener">YouTube</a></li></ul>
     </div>
-    <nav aria-label="Footer">
-      <ul>
-        <li><a href="about.html">About</a></li>
-        <li><a href="features.html">Features</a></li>
-        <li><a href="privacy.html">Privacy &amp; Safety</a></li>
-        <li><a href="roadmap.html">Roadmap</a></li>
-        <li><a href="news.html">News / Community</a></li>
-        <li><span class=pending>Support <span class="soon">(coming soon)</span></span></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="terms.html">Terms of Service</a></li>
-        <li><a href="privacy-policy.html">Privacy Policy</a></li>
-      </ul>
+    <nav class="footer-cols" aria-label="Footer">
+      <div><h2>App</h2><ul><li><a href="features.html">Features</a></li><li><a href="roadmap.html">Roadmap</a></li><li><a href="https://docs.google.com/forms/d/e/1FAIpQLSfpPFkHou2tb_deLwdVKEw17C29ndEgbx3QEqC7tSznqMcQiw/viewform">Get Early Access</a></li></ul></div>
+      <div><h2>Resources</h2><ul><li><a href="news.html">News</a></li><li><span class=pending>Support <span class="soon">(coming soon)</span></span></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h2>Policies</h2><ul><li><a href="privacy.html">Privacy &amp; Safety</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li></ul></div>
+      <div><h2>Official Communities</h2><ul><li><span class=pending>Community and Blogs <span class="soon">(coming soon)</span></span></li></ul></div>
     </nav>
   </div>
-  <div class="wrap"><p class="legal">&copy; 2026 LOUNGE. All rights reserved.</p></div>
+  <p class="legal">2026 &copy; LOUNGE</p>
 </footer>
 </body>
 </html>

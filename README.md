@@ -32,9 +32,7 @@ Do this only when you're ready for the site to be public.
    so nobody else can claim it.
 
 ## Before launch
-- [ ] Add contact email addresses in `src/pages/contact.html`.
-- [ ] Write and have reviewed the Terms of Service and Privacy Policy, then remove
-      their "noindex" entry in `build.py`.
-- [ ] Set the app sign-in and sign-up addresses in `src/content.py`.
+- [ ] Confirm the operator details and data retention periods, get the draft Terms and Privacy
+      Policy reviewed, then remove the draft notices and their "noindex" entry in `build.py`.
 - [ ] Set `SUPPORT_LIVE` / `COMMUNITY_LIVE` to `True` when those sites are online.
 - [ ] Confirm the feature descriptions and roadmap statuses match your plans.

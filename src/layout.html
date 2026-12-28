@@ -29,7 +29,6 @@
     <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu" hidden>Menu</button>
     <nav id="menu" class="menu" aria-label="Main">
       <ul>
-        <li><a data-nav href="{{base}}index.html">Home</a></li>
         <li><a data-nav href="{{base}}features.html">Features</a></li>
         <li><a data-nav href="{{base}}privacy.html">Privacy &amp; Safety</a></li>
         <li><a data-nav href="{{base}}roadmap.html">Roadmap</a></li>
@@ -39,7 +38,7 @@
       </ul>
       <div class="menu-actions">
         <a class="signin" href="{{sign_in}}">Sign In</a>
-        <a class="button button-small" href="{{sign_up}}">Get Started</a>
+        <a class="button button-small button-light" href="{{sign_up}}">Get Early Access</a>
       </div>
     </nav>
   </div>
@@ -50,24 +49,18 @@
 <footer class="footer">
   <div class="wrap footer-grid">
     <div>
-      <p class="brand"><img src="{{base}}assets/logo.png" width="44" height="44" alt=""><span>LOUNGE</span></p>
-      <p>Your space. Your people. Your conversations.</p>
+      <a class="brand" href="{{base}}index.html"><img src="{{base}}assets/logo.png" width="44" height="44" alt=""><span>LOUNGE</span></a>
+      <p>Your space. Your people.<br>Your conversations.</p>
+      <ul class="social" aria-label="LOUNGE on social media">{{social}}</ul>
     </div>
-    <nav aria-label="Footer">
-      <ul>
-        <li><a href="{{base}}about.html">About</a></li>
-        <li><a href="{{base}}features.html">Features</a></li>
-        <li><a href="{{base}}privacy.html">Privacy &amp; Safety</a></li>
-        <li><a href="{{base}}roadmap.html">Roadmap</a></li>
-        <li><a href="{{base}}news.html">News / Community</a></li>
-        <li>{{support_footer}}</li>
-        <li><a href="{{base}}contact.html">Contact</a></li>
-        <li><a href="{{base}}terms.html">Terms of Service</a></li>
-        <li><a href="{{base}}privacy-policy.html">Privacy Policy</a></li>
-      </ul>
+    <nav class="footer-cols" aria-label="Footer">
+      <div><h2>App</h2><ul><li><a href="{{base}}features.html">Features</a></li><li><a href="{{base}}roadmap.html">Roadmap</a></li><li><a href="{{sign_up}}">Get Early Access</a></li></ul></div>
+      <div><h2>Resources</h2><ul><li><a href="{{base}}news.html">News</a></li><li>{{support_footer}}</li><li><a href="{{base}}about.html">About</a></li><li><a href="{{base}}contact.html">Contact</a></li></ul></div>
+      <div><h2>Policies</h2><ul><li><a href="{{base}}privacy.html">Privacy &amp; Safety</a></li><li><a href="{{base}}terms.html">Terms of Service</a></li><li><a href="{{base}}privacy-policy.html">Privacy Policy</a></li></ul></div>
+      <div><h2>Official Communities</h2><ul><li>{{community_footer}}</li></ul></div>
     </nav>
   </div>
-  <div class="wrap"><p class="legal">&copy; {{year}} LOUNGE. All rights reserved.</p></div>
+  <p class="legal">{{year}} &copy; LOUNGE</p>
 </footer>
 </body>
 </html>

@@ -86,6 +86,8 @@ def build():
             "support_nav": C.SUPPORT_URL if C.SUPPORT_LIVE else base + "contact.html#support",
             "support_footer": external(C.SUPPORT_URL, C.SUPPORT_LIVE, "Support"),
             "support_button": external(C.SUPPORT_URL, C.SUPPORT_LIVE, "Support and Safety resources", "button button-ghost"),
+            "social": "".join(f'<li><a href="{u}" rel="noopener">{n}</a></li>' for n, u in C.SOCIAL),
+            "community_footer": external(C.COMMUNITY_URL, C.COMMUNITY_LIVE, "Community and Blogs"),
             "community_button": external(C.COMMUNITY_URL, C.COMMUNITY_LIVE, "Community and Blogs", "button button-ghost"),
             "support_url": C.SUPPORT_URL.removeprefix("https://"),
             "community_url": C.COMMUNITY_URL.removeprefix("https://"),
