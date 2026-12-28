@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds the static site from src/ into docs/. Standard library only."""
-import html, shutil, sys
+import hashlib, html, shutil, sys
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -91,7 +91,9 @@ def build():
             "community_button": external(C.COMMUNITY_URL, C.COMMUNITY_LIVE, "Community and Blogs", "button button-ghost"),
             "support_url": C.SUPPORT_URL.removeprefix("https://"),
             "community_url": C.COMMUNITY_URL.removeprefix("https://"),
-            "year": C.YEAR, "base": base,
+            "year": C.YEAR,
+            # changes whenever the styles or script change, so browsers refetch them
+            "v": hashlib.sha256((SRC / "assets/styles.css").read_bytes() + (SRC / "assets/site.js").read_bytes()).hexdigest()[:8], "base": base,
         }
         out = layout
         for _ in range(2):  # second pass fills tokens inside page content
